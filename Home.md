@@ -1,7 +1,7 @@
 # Development Process on Adobe Students Milo
 https://wiki.corp.adobe.com/display/WEBT/Development+Process+on+Adobe+Students+Milo
 
-As per the [stage/main process change on milo](https://wiki.corp.adobe.com/display/WP4/MILO+Stage+Process), CC Milo will be adopting a similar process for https://github.com/adobecom/adobe-students and will be documented here : 
+As per the [stage/main process](https://wiki.corp.adobe.com/display/WP4/MILO+Stage+Process) change on milo, Adobe Students Milo will be adopting a similar process for [adobe-students](https://github.com/adobecom/adobe-students) and will be documented here : 
 
 "Main" branch will be locked and all the PRs/commits will need to go through "Stage" branch.
 [CC Code Owners](https://github.com/orgs/adobecom/teams/cc-code-owners/members) will be merging PR's from stage to main.
